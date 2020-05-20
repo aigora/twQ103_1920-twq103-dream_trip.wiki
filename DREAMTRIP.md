@@ -4,11 +4,12 @@ Bienvenido a nuestra aplicación DREAMTRIP,un cómodo y sencillo buscador de vue
 
 En primer lugar se selecciona si queremos que nuestro/s billete/s sea solo de ida o de ida y vuelta, y luego nos registramos para hacer el trato más personal.
 
-![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images.png)
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/menu.png)
 
 A continuación de meter nuestro nombre de usuario y los billetes que queremos comparar se abrirá un fichero que nos mostrará todos los destinos disponibles con sus respectivos aeropuertos y según seleccionemos el destino tendremos el precio de nuestros billetes.
 Fichero de destinos:
 
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images.png)
 
 Para poder adaptarnos al consumidor se pregunta la edad del/los pasajeros para así aplicar tarifas de descuento a los niños y personas mayores:
 
