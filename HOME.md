@@ -17,6 +17,7 @@ Explicación de la función: La función recibe una cadena de caracteres, que es
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/eliminarCaracteres.png)
 
 A continuación de meter nuestro nombre de usuario y los billetes que queremos comparar se abrirá un fichero que nos mostrará todos los destinos disponibles con sus respectivos aeropuertos y según seleccionemos el destino tendremos el precio de nuestros billetes.
+
 Fichero de destinos:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/images.png)
@@ -30,6 +31,8 @@ Luego tenemos una selección de preferencias horarias para volar donde podrás e
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/image1.png)
 
 Se tendrá en cuenta los bultos para viajar habiendo un máximo por pasajero y los kilos de cada equipaje teniendo también un máximo de peso. Se mostrará por pantalla un fichero con los distintos precios según los kilos de la maleta para seleccionar cada caso.
+
+Fichero de equipaje:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Equipaje.png)
 
