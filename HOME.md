@@ -16,7 +16,7 @@ Explicación de la función: La función recibe una cadena de caracteres, que es
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/eliminarCaracteres.png)
 
-A continuación de meter nuestro nombre de usuario y los billetes que queremos comparar se abrirá un fichero que nos mostrará todos los destinos disponibles con sus respectivos aeropuertos y según seleccionemos el destino tendremos el precio de nuestros billetes.
+A continuación de meter nuestro nombre de usuario y los billetes que queremos comprar se abrirá un fichero que nos mostrará todos los destinos disponibles con sus respectivos aeropuertos y según seleccionemos el destino tendremos el precio de nuestros billetes. 
 
 Fichero de destinos:
 
