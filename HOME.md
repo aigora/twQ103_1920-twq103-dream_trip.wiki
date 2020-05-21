@@ -16,11 +16,17 @@ Explicación de la función: La función recibe una cadena de caracteres, que es
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/eliminarCaracteres.png)
 
-A continuación de meter el nombre de usuario y los billetes que se desean comprar, se abrirá un fichero que mostrará todos los destinos disponibles con sus respectivos aeropuertos. El destino seleccionado se guardará en el fichero pasajeros.txt. Y según el destino seleccionado los billetes tendrán un precio diferente. Al precio incial de los billetes se le irán implementando unos extras según el tipo de compañía aérea elegida, la hora del vuelo, el tipo de asiento etc.
+A continuación de meter el nombre de usuario y los billetes que se desean comprar, se abrirá un fichero que mostrará todos los destinos disponibles con sus respectivos aeropuertos. El destino seleccionado se guardará en el fichero pasajeros.txt. Y según el destino seleccionado los billetes tendrán un precio diferente. Al precio incial de los billetes se le irán implementando unos extras según el tipo de compañía aérea elegida, la hora del vuelo, el tipo de asiento etc. 
+
+La función costeBilletes calcula el precio incial según el país escogido.
 
 Fichero de destinos:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/images.png)
+
+Explicación de la función: La función recibe el número de billetes y el número del destino (ya que los países están numerados), y calcula el coste total incial (no por pasajero).
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/CosteBilletes.png)
 
 Para poder adaptarnos al consumidor se pregunta la edad del/los pasajero/s para así aplicar tarifas de descuento a los niños y personas mayores:
 
