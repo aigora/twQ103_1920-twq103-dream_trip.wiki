@@ -2,12 +2,11 @@
 
 Bienvenido a nuestra aplicación DREAMTRIP,un cómodo y sencillo buscador de vuelos que se adapta a las necesidades del usuario.
 
-En primer lugar se seleccionamos en un menú de opciones si queremos que nuestro/s billete/s sea solo de ida o de ida y vuelta, y luego nos registramos para hacer el trato más personal.
+En primer lugar el usuario debe seleccionar en un menú de opciones si quiere que su/s billete/s sean solo de ida o de ida y vuelta, o si queremos salir de la aplicación. 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Menu.png)
 
-
-![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/image3.png)
+Una vez elegida una de las opciones de compra, debe registrarse introduciendo un nombre de usuario, el cual no permitirá tener más de 10 caracteres, y en el caso de tener números o signos de puntuación serán eliminados, esto lo realiza la función eliminarCaracteres. 
 
 A continuación de meter nuestro nombre de usuario y los billetes que queremos comparar se abrirá un fichero que nos mostrará todos los destinos disponibles con sus respectivos aeropuertos y según seleccionemos el destino tendremos el precio de nuestros billetes.
 Fichero de destinos:
