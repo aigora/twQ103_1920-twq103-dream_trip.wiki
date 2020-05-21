@@ -49,3 +49,5 @@ La función letraDNI averigua la letra del DNI para los dígitos introducidos.
 Explicación de la función: La función recibe el número del DNI que es introducidos por el usuario, lo divide entre 23 y guarda el resto que ofrece la operación. El resto siempre será un valor que se encuentra entre 0 y 22, y este número determinará cuál es la letra correspondiente.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/FuncionDNI.png)
+
+A la hora de realizar el pago puede elegir entre tarjeta de crédito o PayPal. Si el usuario escoge pagar con tarjeta deberá proporcionar todos los datos de ésta (nombre, apellidos, número de tarjeta, cvc…), por el contrario, para el pago con PayPal introducirá su número de teléfono, clave y dirección de facturación.
