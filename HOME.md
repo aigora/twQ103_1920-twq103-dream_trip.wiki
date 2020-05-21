@@ -20,7 +20,7 @@ A continuación de meter el nombre de usuario y los billetes que se desean compr
 
 La función costeBilletes calcula el precio incial según el país escogido.
 
-Fichero de destinos:
+Fichero de destinos (read):
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/images.png)
 
@@ -28,8 +28,9 @@ Explicación de la función: La función recibe el número de billetes y el núm
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/CosteBilletes.png)
 
-Ejemplo: Si el usuario elige comprar 2 billetes con destino Paises Bajos, Amsterdam (número 37 de destino) la función hace el cálculo e imprime por pantalla. 
+Ejemplo: Si el usuario elige comprar 2 billetes con destino Paises Bajos, Amsterdam (número 37 de destino) la función hace el cálculo de los 2 billetes por el precio de cada uno que en este caso son 120 euros.  
 
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/PrecioInicial.png)
 
 Para poder adaptarnos al consumidor se pregunta la edad del/los pasajero/s para así aplicar tarifas de descuento a los niños y personas mayores:
 
@@ -41,7 +42,7 @@ Luego tenemos una selección de preferencias horarias para volar donde podrá el
 
 Se tendrán en cuenta los bultos para viajar habiendo un máximo por pasajero y los kilos de cada equipaje teniendo también un máximo de peso. Se mostrará por pantalla un fichero con los distintos precios según los kilos de la maleta para seleccionar cada caso.
 
-Fichero de equipaje:
+Fichero de equipaje (read):
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Equipaje.png)
 
