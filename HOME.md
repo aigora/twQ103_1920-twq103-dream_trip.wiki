@@ -2,7 +2,7 @@
 
 Bienvenido a nuestra aplicación DREAMTRIP, un cómodo y sencillo buscador de vuelos que se adapta a las necesidades del usuario.
 
-En primer lugar el usuario debe seleccionar en un menú de opciones si quiere que su/s billete/s sean solo de ida o de ida y vuelta, o si queremos salir de la aplicación. 
+En primer lugar el usuario debe seleccionar en un menú de opciones si quiere que su/s billete/s sean solo de ida o de ida y vuelta, o si quiere salir de la aplicación. 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Menu.png)
 
