@@ -16,7 +16,7 @@ Explicación de la función: La función recibe una cadena de caracteres, que es
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/eliminarCaracteres.png)
 
-A continuación de meter el nombre de usuario y los billetes que se desean comprar se abrirá un fichero que mostrará todos los destinos disponibles con sus respectivos aeropuertos. El destino seleccionado se guardará en el fichero pasajeros.txt. Y según el destino seleccionado los billetes tendrán un precio diferente. Al precio incial de los billetes se le irán implementando unos extras según el tipo de compañía aérea elegida, la hora del vuelo, el tipo de asiento etc.
+A continuación de meter el nombre de usuario y los billetes que se desean comprar, se abrirá un fichero que mostrará todos los destinos disponibles con sus respectivos aeropuertos. El destino seleccionado se guardará en el fichero pasajeros.txt. Y según el destino seleccionado los billetes tendrán un precio diferente. Al precio incial de los billetes se le irán implementando unos extras según el tipo de compañía aérea elegida, la hora del vuelo, el tipo de asiento etc.
 
 Fichero de destinos:
 
