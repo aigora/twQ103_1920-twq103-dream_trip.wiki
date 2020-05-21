@@ -42,6 +42,8 @@ Después de haber elegido facturar o no su equipaje, tendrá que decidir con qu�
 
 Una vez elegido todo, deberá proporcionar el nombre, apellidos y DNI (sin letra) de cada uno de los pasajeros, la información se guadará en el fichero pasajeros.txt, este fichero simula sus billetes para poder volar. 
 
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Datos.png)
+
 La función letraDNI averigua la letra del DNI para los dígitos introducidos. 
 
 Explicación de la función: La función recibe el número del DNI que es introducidos por el usuario, lo divide entre 23 y guarda el resto que ofrece la operación. El resto siempre será un valor que se encuentra entre 0 y 22, y este número determinará cuál es la letra correspondiente.
