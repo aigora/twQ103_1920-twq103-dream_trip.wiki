@@ -36,6 +36,6 @@ Fichero de equipaje:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Equipaje.png)
 
-Después de haber elegido facturar o no su equipaje, tendrá que decidir con qué compañía aérea desea viajar, se presenta una lista de 10 compañías y se pregunta sobre el tipo de billete (bussines o turista).
+Después de haber elegido facturar o no su equipaje, tendrá que decidir con qué compañía aérea desea viajar, se presenta una lista de diez compañías y se pregunta sobre el tipo de billete (bussines o turista).
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Compa%C3%B1%C3%ADaYAsiento.png)
