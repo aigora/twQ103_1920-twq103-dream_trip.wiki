@@ -31,6 +31,5 @@ Luego tenemos una selección de preferencias horarias para volar donde podrás e
 
 Se tendrá en cuenta los bultos para viajar habiendo un máximo por pasajero y los kilos de cada equipaje teniendo también un máximo de peso. Se mostrará por pantalla un fichero con los distintos precios según los kilos de la maleta para seleccionar cada caso.
 
-
-
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Equipaje.png)
 
