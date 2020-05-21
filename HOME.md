@@ -28,6 +28,9 @@ Explicación de la función: La función recibe el número de billetes y el núm
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/CosteBilletes.png)
 
+Ejemplo: Si el usuario elige comprar 2 billetes con destino Paises Bajos, Amsterdam (número 37 de destino) la función hace el cálculo e imprime por pantalla. 
+
+
 Para poder adaptarnos al consumidor se pregunta la edad del/los pasajero/s para así aplicar tarifas de descuento a los niños y personas mayores:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/image.png)
