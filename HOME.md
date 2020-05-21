@@ -1,6 +1,6 @@
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/logo.png)
 
-Bienvenido a nuestra aplicación DREAMTRIP,un cómodo y sencillo buscador de vuelos que se adapta a las necesidades del usuario.
+Bienvenido a nuestra aplicación DREAMTRIP, un cómodo y sencillo buscador de vuelos que se adapta a las necesidades del usuario.
 
 En primer lugar el usuario debe seleccionar en un menú de opciones si quiere que su/s billete/s sean solo de ida o de ida y vuelta, o si queremos salir de la aplicación. 
 
@@ -16,7 +16,7 @@ Explicación de la función: La función recibe una cadena de caracteres, que es
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/eliminarCaracteres.png)
 
-A continuación de meter el nombre de usuario y los billetes que se desean comprar se abrirá un fichero que mostrará todos los destinos disponibles con sus respectivos aeropuertos y según el destino seleccionado los billetes tendrán un precio diferente. Al precio incial de los billetes se le irán implementando unos extras según el tipo de compañía aérea elegida, la hora del vuelo, el tipo de asiento etc.
+A continuación de meter el nombre de usuario y los billetes que se desean comprar se abrirá un fichero que mostrará todos los destinos disponibles con sus respectivos aeropuertos. El destino seleccionado se guardará en el fichero pasajeros.txt. Y según el destino seleccionado los billetes tendrán un precio diferente. Al precio incial de los billetes se le irán implementando unos extras según el tipo de compañía aérea elegida, la hora del vuelo, el tipo de asiento etc.
 
 Fichero de destinos:
 
@@ -39,3 +39,5 @@ Fichero de equipaje:
 Después de haber elegido facturar o no su equipaje, tendrá que decidir con qué compañía aérea desea viajar, se presenta una lista de diez compañías y se pregunta sobre el tipo de billete (bussines o turista).
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Compa%C3%B1%C3%ADaYAsiento.png)
+
+Una vez elegido todo, deberá proporcionar el nombre, apellidos y DNI (sin letra) de cada uno de los pasajeros, la información se guadará en el fichero pasajeros.txt, este fichero simula sus billetes para poder volar. 
