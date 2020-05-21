@@ -8,6 +8,10 @@ En primer lugar el usuario debe seleccionar en un menú de opciones si quiere qu
 
 Una vez elegida una de las opciones de compra, debe registrarse introduciendo un nombre de usuario, el cual no permitirá tener más de 10 caracteres, y en el caso de tener números o signos de puntuación serán eliminados, esto lo realiza la función eliminarCaracteres. 
 
+Explicación de la función: La función recibe una cadena de caracteres, que es el nombre de usuario. Para detectar si un caracter de éste no es una letra se comprueba si su valor es menor de 65 o mayor de 90 (el rango entre 65 y 90 son las letras mayúsculas en la tabla ASCII) y menor de 97 o mayor de 122 (el rango entre 97 y 122 son las letras minúsculas de la tabla ASCII), en ese caso desplaza el resto de caracteres a la izquierda, la posición del iterador s debe seguir siendo la misma, pero ahora para otro caracter. 
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/eliminarCaracteres.png)
+
 A continuación de meter nuestro nombre de usuario y los billetes que queremos comparar se abrirá un fichero que nos mostrará todos los destinos disponibles con sus respectivos aeropuertos y según seleccionemos el destino tendremos el precio de nuestros billetes.
 Fichero de destinos:
 
