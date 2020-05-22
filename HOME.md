@@ -47,10 +47,6 @@ En el caso de escoger también billete/s de regreso, deberá seleccionar una de 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Regreso.png)
 
-Cuando se selecciona una de las opciones hemos creado una función que según dicha selección te diga el precio del billete de vuelta para así ahorrar espacio y que esté más claro.
-
-![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/funcioncompa%C3%B1ias.png)
-
 Se tendrán en cuenta los bultos para viajar habiendo un máximo por pasajero y los kilos de cada equipaje teniendo también un máximo de peso. Se mostrará por pantalla un fichero con los distintos precios según los kilos de la maleta para seleccionar cada caso.
 
 Fichero de equipaje (read):
