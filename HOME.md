@@ -94,3 +94,7 @@ En el fichero pasajeros.txt se encuentra nuestra información, así como el orig
 Ejemplo (para la opción 2, sólo billetes de ida):
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Pasajeros.png)
+
+Todos los pasos que acabamos de explicar se encuentran recogidos en este diagrama de flujo:
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/DiagramaDeFlujo.jpg)
