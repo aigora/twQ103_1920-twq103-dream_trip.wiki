@@ -111,7 +111,7 @@ La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strlen.png)
 
-2.Para copiar el nombre de usuario introducido por el comprador (usernameOriginal) en otro que, en caso de ser necesario, habría sido corregido por la función (username) antes explicada (eliminarCaracteres).
+2.Para copiar el nombre de usuario introducido por el comprador (usernameOriginal) en otro que, en caso de ser necesario, habría sido corregido (username) por la función antes explicada (eliminarCaracteres).
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcpy.png)
 
@@ -120,6 +120,8 @@ La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcmp.png)
 
 Por otro lado, la librería de ``#include<windows.h>`` es para que al ejecutar nuestro programa junto con el siguiente código ``system ("COLOR 71");`` , la salida por consola sea de tono azul/gris.
+
+El único limpiador de buffer que hemos utilizado ha sido el ``fflush(stdin);`` para que no se salte líneas a la hora de ejecutar cuando se utilizan cadenas de caracteres.
 
 Todos los pasos que hemos explicado anteriormente se encuentran recogidos en este diagrama de flujo:
 
