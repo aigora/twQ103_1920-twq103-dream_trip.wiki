@@ -85,3 +85,9 @@ Una vez realizado el pago preguntamos al usuario si desea recibir o no justifica
 Finalmente el programa termina y se volverá a repetir indefinidamente hasta que el usuario marque la opción salir en el menú de opciones. 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Fin.png)
+
+En el fichero pasajeros.txt se encuentra nuestra información, así como el origen del vuelo, el destino (y el lugar de aterrizaje), las fechas y los nombres y apellidos de los pasajeros con su DNI. 
+
+Ejemplo (para la opción 2, sólo billetes de ida):
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Pasajeros.png)
