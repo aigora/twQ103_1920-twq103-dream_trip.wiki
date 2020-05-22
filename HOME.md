@@ -110,7 +110,7 @@ La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strlen.png)
 
-2.
+2.Para copiar el nombre de usuario introducido por el comprador en otro que ha sido corregido por la función antes explicada (eliminarcaracteres).
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcpy.png)
 
