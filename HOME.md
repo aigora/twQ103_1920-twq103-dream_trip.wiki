@@ -66,7 +66,7 @@ Explicación de la función: La función recibe el número del DNI que es introd
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/FuncionDNI.png)
 
-A la hora de realizar el pago puede elegir entre tarjeta de crédito/débito o PayPal. Si el usuario escoge pagar con tarjeta deberá proporcionar todos los datos de ésta (nombre, apellidos, número de tarjeta, cvc…), por el contrario, para el pago con PayPal introducirá su número de teléfono, clave y dirección de facturación.
+A la hora de realizar el pago puede elegir entre tarjeta de crédito/débito o PayPal. Si el usuario escoge pagar con tarjeta deberá proporcionar todos los datos de ésta (nombre, apellidos, número de tarjeta, cvc…), por el contrario, para el pago con PayPal introducirá su número de teléfono, clave y dirección de facturación. La clave se pedirá una segunda vez para comprobar que es idéntica a la primera, en caso de no ser así, el programa la volverá a pedir hasta que ambas veces coincida. 
 
 Pago con tarjeta:
 
