@@ -81,3 +81,7 @@ Una vez realizado el pago preguntamos al usuario si desea recibir o no justifica
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Correo.png)
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Justificante.png)
+
+Finalmente el programa termina y se volverá a repetir indefinidamente hasta que el usuario marque la opción salir en el menú de opciones. 
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Fin.png)
