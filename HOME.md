@@ -4,13 +4,16 @@ Bienvenido a nuestra aplicación DREAMTRIP, un cómodo y sencillo buscador de vu
 
 En primer lugar el usuario debe seleccionar en un menú de opciones si quiere que su/s billete/s sean solo de ida o de ida y vuelta, o si quiere salir de la aplicación. 
 
+
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Menu.png)
 
 Una vez elegida una de las opciones de compra, debe registrarse introduciendo un nombre de usuario, el cual no permitirá tener más de 10 caracteres, y en el caso de tener números o signos de puntuación serán eliminados, esto lo realiza la función eliminarCaracteres. 
 
 Ejemplo:
 
-![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Usuario.png)
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Usuarioo.png)
+
 
 Explicación de la función: La función recibe una cadena de caracteres, que es el nombre de usuario. Para detectar si un caracter de éste no es una letra se comprueba si su valor es menor de 65 o mayor de 90 (el rango entre 65 y 90 son las letras mayúsculas en la tabla ASCII) y menor de 97 o mayor de 122 (el rango entre 97 y 122 son las letras minúsculas de la tabla ASCII), en ese caso desplaza el resto de caracteres a la izquierda, la posición del iterador s debe seguir siendo la misma, pero ahora para otro caracter. 
 
