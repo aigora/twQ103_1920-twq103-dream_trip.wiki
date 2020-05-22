@@ -106,11 +106,12 @@ Estas son las diferentes librerías usadas para facilitarnos la programación:
 #include<windows.h>``
 
 La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
+
 1.Para calcular la longitud del nombre de usuario y que no pueda superarse de los dígitos establecidos.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strlen.png)
 
-2.Para copiar el nombre de usuario introducido por el comprador en otro que ha sido corregido por la función antes explicada (eliminarcaracteres).
+2.Para copiar el nombre de usuario introducido por el comprador (username) en otro que ha sido corregido si es necesario por la función (usernameOriginal) antes explicada (eliminarcaracteres).
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcpy.png)
 
@@ -118,8 +119,8 @@ La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcmp.png)
 
-Por otro lado, la librería de ``#include<windows.h>`` es para que al ejecutar nuestro programa junto con el siguiente código ``system ("COLOR 71");`` , la salida por consola sea de tono azul/gris
+Por otro lado, la librería de ``#include<windows.h>`` es para que al ejecutar nuestro programa junto con el siguiente código ``system ("COLOR 71");`` , la salida por consola sea de tono azul/gris.
 
-Todos los pasos que acabamos de explicar se encuentran recogidos en este diagrama de flujo:
+Todos los pasos que hemos explicado anteriormente se encuentran recogidos en este diagrama de flujo:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/DiagramaDeFlujo.jpg)
