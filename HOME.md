@@ -116,6 +116,7 @@ La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 
 3.Para comparar que las dos claves introducidas por el usuario sean las mías y verificar que no se ha equivocado a la hora de introducirlas.
 
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcmp.png)
 
 Todos los pasos que acabamos de explicar se encuentran recogidos en este diagrama de flujo:
 
