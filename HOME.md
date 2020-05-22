@@ -77,3 +77,6 @@ Pago con PayPal:
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/PayPal.png)
 
 Una vez realizado el pago preguntamos al usuario si desea recibir o no justificante de su compra, en caso afirmativo deberá introducir su correo electrónico. Para comprobar que el correo introducido es válido, se comprobará que ha introducido un"@" y un "."
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Correo.png)
+
