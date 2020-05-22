@@ -89,7 +89,7 @@ Finalmente el programa termina y se volverá a repetir indefinidamente hasta que
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Fin.png)
 
-En el fichero pasajeros.txt se encuentra nuestra información, así como el origen del vuelo, el destino (y el lugar de aterrizaje), las fechas y los nombres y apellidos de los pasajeros con su DNI. 
+En el fichero pasajeros.txt se encuentra nuestra información, así como el origen del vuelo, el destino (y el lugar de aterrizaje), las fechas y los nombres y apellidos de los pasajeros con su DNI. Este fichero se abre en modo "a" (append), se crea si no existe, y en caso de que exista no borra nada del fichero, lo que vayamos escribiendo se añade a continuación de lo que ya existe. 
 
 Ejemplo (para la opción 2, sólo billetes de ida):
 
