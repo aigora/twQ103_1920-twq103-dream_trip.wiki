@@ -105,14 +105,17 @@ Estas son las diferentes librerías usadas para facilitarnos la programación:
 #include<string.h>
 #include<windows.h>``
 
-La librería de ``#include<string.h>´´ la hemos usado en estos diferentes casos:
+La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 1.Para calcular la longitud del nombre de usuario y así que no puedan superarse los dígitos establecidos.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strlen.png)
 
 2.
 
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcpy.png)
+
 3.Para comparar que las dos claves introducidas por el usuario sean las mías y verificar que no se ha equivocado a la hora de introducirlas.
+
 
 Todos los pasos que acabamos de explicar se encuentran recogidos en este diagrama de flujo:
 
