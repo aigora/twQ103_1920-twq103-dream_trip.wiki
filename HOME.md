@@ -70,6 +70,8 @@ A la hora de realizar el pago puede elegir entre tarjeta de crédito/débito o P
 
 Pago con tarjeta:
 
-![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Tarjeta.png)
+
 
 Pago con PayPal:
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/PayPal.png)
