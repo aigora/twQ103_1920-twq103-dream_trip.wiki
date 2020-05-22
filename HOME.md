@@ -57,7 +57,7 @@ Después de haber elegido facturar o no su equipaje, tendrá que decidir con qu�
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Compa%C3%B1%C3%ADaYAsiento.png)
 
-Una vez seleccionada la compañía hemos creado una función que te indique el precio según la compañía seleccionada para así ahorrar espacio y que quedé más claro para el consumidor:
+Una vez seleccionada la compañía hemos creado una función que te indica el precio según la compañía seleccionada para así ahorrar espacio y que quede más claro para el consumidor:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/funcioncompa%C3%B1ias.png)
 
@@ -98,6 +98,10 @@ En el fichero pasajeros.txt se encuentra nuestra información, así como el orig
 Ejemplo (para la opción 2, sólo billetes de ida):
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Pasajeros.png)
+
+``#include<stdio.h>
+#include<string.h>
+#include<windows.h>``
 
 Todos los pasos que acabamos de explicar se encuentran recogidos en este diagrama de flujo:
 
