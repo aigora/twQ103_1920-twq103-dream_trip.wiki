@@ -57,6 +57,10 @@ Después de haber elegido facturar o no su equipaje, tendrá que decidir con qu�
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Compa%C3%B1%C3%ADaYAsiento.png)
 
+Una vez seleccionada la compañía hemos creado un fichero que te indique el precio según la compañía seleccionada para así ahorrar espacio y que quedé más claro para el consumidor:
+
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/funcioncompa%C3%B1ias.png)
+
 Una vez elegido todo, deberá proporcionar el nombre, apellidos y DNI (sin letra) de cada uno de los pasajeros, la información se guadará en un vector de estructuras y en el fichero pasajeros.txt, este fichero simula sus billetes para poder volar. 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Estructura.png)
