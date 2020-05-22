@@ -106,7 +106,7 @@ Estas son las diferentes librerías usadas para facilitarnos la programación:
 #include<windows.h>``
 
 La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
-1.Para calcular la longitud del nombre de usuario y así que no puedan superarse los dígitos establecidos.
+1.Para calcular la longitud del nombre de usuario y que no pueda superarse de los dígitos establecidos.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strlen.png)
 
