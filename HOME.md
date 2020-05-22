@@ -36,7 +36,7 @@ Para poder adaptarnos al consumidor se pregunta la edad del/los pasajero/s para 
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/image.png)
 
-Luego tenemos una selección de preferencias horarias para el vuelo de ida donde podrá elegir mañana, tarde, noche y madrugada y a partir de ahí seleccionar la hora concreta, estos horarios hemos decidido ponerlos como funciones para que ocupen menos espacio en el código y sean más fáciles de volver a implementar.
+Luego tenemos una selección de preferencias horarias para el vuelo de ida donde podrá elegir entre mañana, tarde, noche o madrugada y a partir de ahí seleccionar la hora concreta, estos horarios hemos decidido ponerlos como funciones para que ocupen menos espacio en el código y sean más fáciles de volver a implementar.
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/image1.png)
 
