@@ -80,3 +80,4 @@ Una vez realizado el pago preguntamos al usuario si desea recibir o no justifica
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Correo.png)
 
+![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/Justificante.png)
