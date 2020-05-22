@@ -118,6 +118,8 @@ La librería de ``#include<string.h>`` la hemos usado en estos diferentes casos:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/images/strcmp.png)
 
+Por otro lado, la librería de ``#include<windows.h>`` es para que al ejecutar nuestro programa junto con el siguiente código ``system ("COLOR 71");`` , la salida por consola sea de tono azul/gris
+
 Todos los pasos que acabamos de explicar se encuentran recogidos en este diagrama de flujo:
 
 ![](https://github.com/aigora/twQ103_1920-twq103-dream_trip/blob/master/DiagramaDeFlujo.jpg)
